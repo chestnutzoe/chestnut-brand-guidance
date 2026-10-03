@@ -1,9 +1,11 @@
 {
   "repository": "chestnutzoe/chestnut-skills",
-  "commit": "5e5b77cf63eb3ce35382492e07fe038eb48b8ef0",
+  "commit": "6eefdf8251c7474697de0e1548cc87edb12cab4d",
   "path": "skills/chestnut-brand-guidance",
   "skill": "chestnut-brand-guidance",
   "files": [
-    "SKILL.md"
+    "SKILL.md",
+    "references/delivery.md",
+    "references/visual-delivery.md"
   ]
 }
